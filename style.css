@@ -1,0 +1,136 @@
+/* ========== Global Styles ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #FFF7F2;
+    color: #333;
+}
+
+/* ========== Header with Logo ========== */
+header {
+    background: #FFD6C7;
+    padding: 10px 20px;
+    border-bottom: 3px solid #FFB49A;
+}
+
+/* Flex layout to align logo and nav */
+header div {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* center logo + nav horizontally */
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Logo image styling */
+header img {
+    height: 60px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Navigation links */
+nav a {
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 700;
+    color: #444;
+    font-size: 17px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #E64B2E;
+    text-shadow: 0 0 8px #fff;
+}
+
+/* ========== Hero Section ========== */
+.hero {
+    text-align: center;
+    margin: 65px auto;
+    width: 85%;
+}
+
+.hero h1, .hero h2 {
+    color: #E06443;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+/* ========== Button Styles ========== */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    margin-top: 20px;
+    border-radius: 30px;
+    background: #FF8E6E;
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #E06443;
+    transform: scale(1.06);
+}
+
+/* ========== Cute Services Section ========== */
+.services-container {
+    width: 90%;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: #FFE3D8;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s ease;
+    border: 2px solid #FFB49A;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    background: #FFD3C0;
+}
+
+/* ========== Footer ========== */
+footer {
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+    background: #FFD6C7;
+    font-size: 14px;
+    font-weight: 500;
+    border-top: 3px solid #FFB49A;
+}
+
+footer a {
+    color: #E06443;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ========== Responsive Design for Header ========== */
+@media screen and (max-width: 768px) {
+    header div {
+        flex-direction: column;
+    }
+    nav a {
+        margin: 8px 12px;
+    }
+}
